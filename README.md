@@ -30,7 +30,7 @@
 | 原始目录 | `Python/14WebScrapingPerformance` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonWebScrapingPerformance`](https://github.com/YuZhangWang/PythonWebScrapingPerformance) |
-| 配套博客 | [Web Scraping Performance](https://yuzhang.wang/project-python-web-scraping-performance/) |
+| 配套博客 | [Web Scraping Performance](https://yuzhang.wang/315-python-web-scraping-performance/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ def GetMovieLink(RespTree):
 
 ## 相关文章
 
-- 博客文章：[Web Scraping Performance](https://yuzhang.wang/project-python-web-scraping-performance/)
+- 博客文章：[Web Scraping Performance](https://yuzhang.wang/315-python-web-scraping-performance/)
 - GitHub 仓库：[PythonWebScrapingPerformance](https://github.com/YuZhangWang/PythonWebScrapingPerformance)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
